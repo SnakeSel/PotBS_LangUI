@@ -1,13 +1,13 @@
 module github.com/snakesel/potbs_langui
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/bas24/googletranslatefree v0.0.0-20231117033553-f5859fe54d30
 	github.com/gotk3/gotk3 v0.6.3
 	github.com/snakesel/libretranslate v0.0.2
 	github.com/tealeg/xlsx/v3 v3.3.6
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 	gopkg.in/ini.v1 v1.67.0
 )
 
